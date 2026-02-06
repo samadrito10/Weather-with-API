@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body{
+    height: 100%;
+    width: 100%;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: linear-gradient(90deg, rgba(2,0,36,1) 0%, rgba(9,9,121,1) 35%, rgba(0,212,255,1) 100%);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+h1{
+    font-size: 3rem;
+    color: #fff;
+    margin-bottom: 20px;
+}
+h2{
+    font-size: 2rem;
+    color: #fff;
+}
+h3{
+    font-size: 1.5rem;
+    color: #fff;
+    margin-bottom: 40px;
+}
